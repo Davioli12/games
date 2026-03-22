@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGames - Página Inicial</title>
+    <link rel="stylesheet" href="src/css/index.css">
+</head>
+
+<body>
+    <header class="bar up">
+        <ul class="list">
+            <li class="list-item"><a href="index.html#" class="link">Inicio</a></li>
+            <li class="list-item"><a href="#games-list" class="link">Jogos</a></li>
+            <li class="list-item"><a href="" class="link">Sobre</a></li>
+        </ul>
+    </header>
+    <main>
+        <div class="presents">
+            <h1 class="title">WebGames</h1>
+            <div id="cfgloader"></div>
+            <script src="src/js/cfgloader.js"></script>
+            <p class="description">Plataforma de Mine-Jogos no GitHub.</p>
+        </div>
+
+        <div id="games-list" class="games-list">
+            <script src="src/js/api-games.js"></script>
+        </div>
+    </main>
+
+    <footer class="bar down">
+        <div class="about">
+            <h3 class="footer-title">Sobre</h3>
+            <p class="footer-description">🎮 WebGames &copy; 2026
+
+                Este projeto foi desenvolvido com foco em aprendizado, experimentação e evolução no desenvolvimento web.
+                Todos os jogos e sistemas presentes nesta plataforma foram construídos utilizando tecnologias front-end,
+                explorando conceitos como lógica de programação, manipulação do DOM e integração com dados simulados.
+
+                💡 A proposta é criar um ambiente simples, acessível e em constante evolução, onde novas ideias podem
+                ser testadas e aprimoradas ao longo do tempo.
+
+                ⚙️ Projeto open-source sob licença MIT — sinta-se livre para explorar, estudar e contribuir.
+
+                🚀 Desenvolvido por Davi de Oliveira Santos</p>
+        </div>
+        <div class="links footer">
+            <h3 class="footer-links">Links do Criador</h3>
+            <p>Veja meu <a class="link creator" href="https://github.com/davioli12" target="_blank">GitHub</a></p>
+            <p>Veja meu <a class="link" href="https://davioli12.github.io/portifolio" target="_blank">Portfólio</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>

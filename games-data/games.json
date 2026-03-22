@@ -1,0 +1,16 @@
+[
+  {
+    "nome": "Jogo da Velha",
+    "descricao": "Clássico jogo 3x3",
+    "versao": "1.0",
+    "criador": "SeuNome",
+    "rota": "/games/velha/index.html"
+  },
+  {
+    "nome": "Snake",
+    "descricao": "Jogo da cobrinha",
+    "versao": "1.2",
+    "criador": "SeuNome",
+    "rota": "/games/snake/index.html"
+  }
+]
